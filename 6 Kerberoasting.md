@@ -12,7 +12,7 @@ New-ADUser -Name "SQLServiceAcc" -SamAccountName "sqlservice" -UserPrincipalName
 ```
 
 ```
-> setspn -a MSSQLSvc/sql.name.com:1433 sqlservice > Verify: `setspn -L sqlservice`
+> setspn -a MSSQLSvc/sql.name.com:1433 sqlservice > Verify: setspn -L sqlservice
 ```
 ## 2. Check Adapter & Time Sync (Kali & DC)
 ```
