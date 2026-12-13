@@ -9,6 +9,7 @@
 
 ## 1. Populate AD with BadBlood (Windows Server — Domain Admin)
 Connect to Internet > Install Git > 
+
 PowerShell: `New-Item -ItemType Directory -Path "C:\Tools" -Force` 
 > `cd C:\Tools` 
 > `git clone https://github.com/davidprowe/BadBlood.git` 
