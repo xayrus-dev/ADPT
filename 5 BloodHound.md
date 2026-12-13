@@ -25,7 +25,7 @@ Execution:
 Launch:
 > `.\Invoke-BadBlood.ps1`
 
->.\Invoke-BadBlood.ps1 -UserCount 100 -GroupCount 30 -ComputerCount 10
+>.\Invoke-BadBlood.ps1 -UserCount 20 -GroupCount 10 -ComputerCount 5
 > Type `badblood`
 ```
 ## 2. Deploy BloodHound (Kali Linux)
