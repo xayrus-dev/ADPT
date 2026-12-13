@@ -30,7 +30,7 @@ Verify both VMs use the same adapter
 > `Ctrl + X` > `Y` > `Enter`
 
 ## 5. Crack Hash Offline (Kali)
-```
+``
 - **John the Ripper:** `john --format=krb5tgs --wordlist=password.txt kerberoast_hashes.txt` > Recovers `Password123!`
 - **Hashcat (Mode `13100`):** `hashcat -m 13100 kerberoast_hashes.txt password.txt --force` > Recovers `Password123!`
-```
+``
