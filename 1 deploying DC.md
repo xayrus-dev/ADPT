@@ -18,7 +18,7 @@ deploying domain controller
 
 # Deploying a Domain Controller (Lab 1)
 
-**Network (Host-Only | Domain: `surya.com` | Mask: `255.255.255.0` | GW & DNS: `192.168.10.1`)**
+**Network (Host-Only | Domain: `name.com` | Mask: `255.255.255.0` | GW & DNS: `192.168.10.1`)**
 - **DC (Windows Server):** `192.168.10.1`
 - **Client (Windows 10 Pro):** `192.168.10.2`
 - **Attacker (Kali Linux):** `192.168.10.3`
@@ -27,13 +27,13 @@ deploying domain controller
 Rename Server & Reboot > `ncpa.cpl` > Adapter Properties > Disable IPv6 > Set IPv4 (`192.168.10.1`), GW (`192.168.10.1`), DNS (`192.168.10.1`) > Server Manager > Add Roles and Features > Select **AD DS** & **DNS** > Install > Close
 
 ## 2. Promote to Domain Controller
-Server Manager > Notification Flag > Promote this server to a domain controller > Add a new forest (`surya.com`) > Keep **DNS** & **GC** checked > Set DSRM Password > Next (ignore DNS delegation warning) > Verify NetBIOS & default paths > Prerequisites Check > Install (Auto-reboot)
+Server Manager > Notification Flag > Promote this server to a domain controller > Add a new forest (`name.com`) > Keep **DNS** & **GC** checked > Set DSRM Password > Next (ignore DNS delegation warning) > Verify NetBIOS & default paths > Prerequisites Check > Install (Auto-reboot)
 
 ## 3. Join Windows 10 Pro to Domain
-`Win + R` > `ncpa.cpl` > Adapter Properties > Disable IPv6 > Set IPv4 (`192.168.10.2`), GW (`192.168.10.1`), Preferred DNS (`192.168.10.1`) > `Win + R` > `sysdm.cpl` > Change > Set PC Name & Domain (`surya.com`) > Enter `SURYA\Administrator` creds > Restart
+`Win + R` > `ncpa.cpl` > Adapter Properties > Disable IPv6 > Set IPv4 (`192.168.10.2`), GW (`192.168.10.1`), Preferred DNS (`192.168.10.1`) > `Win + R` > `sysdm.cpl` > Change > Set PC Name & Domain (`name.com`) > Enter `SURYA\Administrator` creds > Restart
 
 ## 4. Add Kali Linux to Network
 Network Manager > Wired Connection 1 Settings > Disable IPv6 > IPv4 Manual (`192.168.10.3/24`, GW `192.168.10.1`, DNS `192.168.10.1`) > Save > Toggle Wired Connection Off/On
 
 ## 5. Verify & Snapshot
-Login as `SURYA\Administrator` > Check ADUC & DNS Forward Lookup Zone > Run `netdom query fsmo` (DC) > `ping` all IPs & `ping name.com` > Shut down VMs & take baseline snapshots
+Login as `NAME\Administrator` > Check ADUC & DNS Forward Lookup Zone > Run `netdom query fsmo` (DC) > `ping` all IPs & `ping name.com` > Shut down VMs & take baseline snapshots
