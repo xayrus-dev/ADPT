@@ -1,6 +1,6 @@
 # SMB Relay Attack Demonstration 
 
-**Lab Setup (Domain: `surya.com` | All VMs pingable)**
+**Lab Setup (Domain: `name.com` | All VMs pingable)**
 - **DC / Victim Client (Windows Server 2016):** `192.168.10.1` *(SMB signing ON by default)*
 - **Target (Windows 10):** `192.168.10.2` *(SMB signing OFF by default)*
 - **Attacker (Kali Linux):** `192.168.10.3`
