@@ -62,7 +62,7 @@ Apache server > `sudo systemctl start apache2`
 ```
 Browser > `http://192.168.10.3/drop/` > Download `SharpHound.exe` 
 CMD/PowerShell > `cd Downloads` > `dir` 
-Run> `.\SharpHound.exe --CollectionMethods All --Domain surya.com --ZipFileName BadBlood_data.zip`
+Run> `.\SharpHound.exe --CollectionMethods All --Domain name.com --ZipFileName BadBlood_data.zip`
 ```
 ## 5. Analyze Attack Paths (Kali Linux)
 Transfer `BadBlood_data.zip` to Kali 
