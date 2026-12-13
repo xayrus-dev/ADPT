@@ -1,4 +1,4 @@
-# Credential Dumping with Mimikatz (Assignment 7)
+# Credential Dumping with Mimikatz 
 
 **Lab Setup (Domain: `name.com` | Same Adapter | All VMs pingable)**
 - **DC (Windows Server):** `192.168.1.1/24` *(or `192.168.10.1`)*
