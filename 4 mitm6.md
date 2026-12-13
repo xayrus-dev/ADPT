@@ -1,4 +1,4 @@
-# IPv6 Attack using mitm6 (Assignment 4)
+# IPv6 Attack using mitm6
 
 **Lab Setup (Domain: `surya.com` | IPv6 Enabled | All VMs pingable)**
 - **DC / DNS (Windows Server 2016):** `192.168.10.1`
@@ -25,3 +25,5 @@ Open Browser > Visit any HTTP URL (e.g., `http://anything.com`)
 
 ## 6. Verify LDAP Dump (Kali — Tab 2)
 Confirm relay to `ldap://192.168.10.1` & `Domain info dumped into lootdir` (`loot0`) > If missed, `Ctrl + C` > Restart Tab 2 command > Re-trigger browser
+
+The folder location will be = the terminal opening location (/root)
