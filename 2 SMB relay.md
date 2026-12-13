@@ -1,4 +1,4 @@
-# SMB Relay Attack Demonstration (Assignment 3)
+# SMB Relay Attack Demonstration 
 
 **Lab Setup (Domain: `surya.com` | All VMs pingable)**
 - **DC / Victim Client (Windows Server 2016):** `192.168.10.1` *(SMB signing ON by default)*
