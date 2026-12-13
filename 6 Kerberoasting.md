@@ -8,11 +8,11 @@
 
 ## 1. Create Service Account & SPN (DC — Admin PowerShell)
 ```
-`New-ADUser -Name "SQLServiceAcc" -SamAccountName "sqlservice" -UserPrincipalName "sqlservice@name.com" -AccountPassword (ConvertTo-SecureString "Password123!" -AsPlainText -Force) -Enabled $true`
+New-ADUser -Name "SQLServiceAcc" -SamAccountName "sqlservice" -UserPrincipalName "sqlservice@name.com" -AccountPassword (ConvertTo-SecureString "Password123!" -AsPlainText -Force) -Enabled $true
 ```
 
 ```
-> `setspn -a MSSQLSvc/sql.name.com:1433 sqlservice` > Verify: `setspn -L sqlservice`
+> setspn -a MSSQLSvc/sql.name.com:1433 sqlservice > Verify: `setspn -L sqlservice`
 ```
 ## 2. Check Adapter & Time Sync (Kali & DC)
 ```
