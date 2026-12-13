@@ -11,7 +11,7 @@
 Open Terminal > `sudo responder -I eth0 -dw` *(listens & poisons LLMNR/NBT-NS broadcasts)*
 
 ## 2. Trigger DNS Fallback (Windows 10 Client)
-`Win + R` > Type non-existent share path (e.g., `\\Name`) > Enter
+`Win + R` > Type non-existent share path (e.g., `\\RandomDirName`) > Enter
 
 ## 3. Capture & Save Hash (Kali)
 Check Responder output for captured **Net-NTLMv2** hash > Copy full hash (`User::Domain:...`) > `nano hash.txt` > Paste hash > `Ctrl + X` > `Y` > `Enter`
